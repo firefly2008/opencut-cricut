@@ -18,6 +18,13 @@ geen codec, totdat een IT-jurist heeft gekeken (zie `docs/LEGAL.md`).
 * `ProtocolCodec`-trait: plug-in voor het machineprotocol. Zonder codec geeft
   `encode` een duidelijke melding in plaats van een vage I/O-fout.
 
+## Opnametool (clean-room stap 1)
+
+`cricut-capture` leest een eigen opname van het verkeer tussen Design Space en
+je machine (Wireshark/USBPcap of Android-btsnoop) en maakt een overzicht,
+JSON Lines en een spec-sjabloon. Hij stuurt niets naar de machine. Zie
+`docs/OPNAME.md`.
+
 ## Bouwen
 
 Verwacht een checkout van `opencut` naast deze map:

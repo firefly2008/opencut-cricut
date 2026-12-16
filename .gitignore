@@ -1,1 +1,7 @@
 /target
+# Ruwe opnames blijven lokaal (clean-room: niet naar Team B of git).
+/opnames/
+*.pcap
+*.pcapng
+btsnoop*.log
+*.jsonl
