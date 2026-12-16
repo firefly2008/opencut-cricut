@@ -1,0 +1,14 @@
+[package]
+name = "opencut-driver-cricut"
+description = "Losse Cricut-driver voor OpenCut: detectie, modelprofielen en een plug-in voor het machineprotocol (zonder sleutels of fabriekscode)"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+# Verwacht een checkout van github.com/firefly2008/opencut naast deze map.
+opencut-core = { path = "../opencut/crates/core" }
+opencut-driver-api = { path = "../opencut/crates/driver-api" }
+thiserror = "2"
