@@ -13,6 +13,7 @@
 //! Wat er níet in zit: een codec voor de versleutelde fabrieksfirmware.
 //! Zonder codec geeft [`CricutDriver::encode`] een duidelijke fout.
 
+pub mod capture;
 pub mod codec;
 pub mod detect;
 pub mod models;
